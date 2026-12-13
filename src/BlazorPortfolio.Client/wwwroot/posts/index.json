@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "Slug": "prompting-pas-mort-regle-mesuree",
+      "Title": "Le prompting n'est pas mort, il exige des règles plus précises : j'en ai mesuré une",
+      "Summary": "On lit partout qu'Anthropic a enterré les sous-agents et qu'il faut cesser de dire au modèle de vérifier. Les textes disent autre chose : retirer ce que le modèle fait déjà, rendre précis ce qu'il ne fait pas. Une règle de mon agent laissait une porte de sortie, je l'ai fermée, puis mesurée sur dix sessions. Le résultat n'est pas celui que j'espérais.",
+      "PublishedAt": "2026-12-13",
+      "Tags": [
+        "Claude Code",
+        "Agents IA",
+        "Prompting",
+        "Mesure"
+      ]
+    },
+    {
       "Slug": "video-lemo-opuscar-claude-code",
       "Title": "Une vidéo d'une minute entièrement codée par Claude Code : prérequis, résultat et prix",
       "Summary": "J'ai essayé lemo-opuscar, une bibliothèque qui fait réaliser un film à un agent de code, pour expliquer le workflow de mon template .NET. Les prérequis, la sûreté du plugin, une voix Kokoro clonée avec Qwen sans carte graphique, la vidéo obtenue, ses péripéties, et les 17 dollars qu'elle aurait coûté à l'API.",

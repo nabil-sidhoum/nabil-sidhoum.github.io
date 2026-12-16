@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "Slug": "plan-de-sortie-six-mois-apres",
+      "Title": "Six mois après mon plan de sortie : ce qui tient sans Claude Code, et ce qui s'y est couplé sans que je le décide",
+      "Summary": "En juin, j'écrivais un plan pour ne plus dépendre d'un seul fournisseur d'IA. Six mois plus tard, le template parallèle n'existe pas, et le mien s'est attaché à Claude Code par petites décisions rationnelles. Ce que trois outils d'agent attendent d'un dépôt, ce qui tient sans eux, et pourquoi un plan de sortie qu'on ne rejoue pas se périme.",
+      "PublishedAt": "2026-12-16",
+      "Tags": [
+        "Claude Code",
+        "Agents IA",
+        "Architecture",
+        "Souveraineté"
+      ]
+    },
+    {
       "Slug": "video-lemo-opuscar-claude-code",
       "Title": "Une vidéo d'une minute entièrement codée par Claude Code : prérequis, résultat et prix",
       "Summary": "J'ai essayé lemo-opuscar, une bibliothèque qui fait réaliser un film à un agent de code, pour expliquer le workflow de mon template .NET. Les prérequis, la sûreté du plugin, une voix Kokoro clonée avec Qwen sans carte graphique, la vidéo obtenue, ses péripéties, et les 17 dollars qu'elle aurait coûté à l'API.",

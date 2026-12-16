@@ -21,7 +21,7 @@ Portfolio personnel, **Blazor WebAssembly .NET 10**. SPA statique hébergée sur
 
 | Package | Version |
 |---------|---------|
-| `Microsoft.AspNetCore.Components.WebAssembly` | 10.0.8 |
+| `Microsoft.AspNetCore.Components.WebAssembly` | 10.0.16 |
 | `xunit` | 2.9.3 |
 | `RichardSzalay.MockHttp` | 7.0.0 |
 | `Markdig` | 0.38.0 *(rendu Markdown du blog)* |

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" font-family="'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif" role="img" aria-label="Protocole de la mesure : dix sessions identiques où seule la formulation de la règle change, classées d'après le journal de session en trois catégories, vérifié, sortie ou incapacité">
+  <desc>Schéma du protocole en trois étages. Premier étage, ce que reçoit chaque essai : un projet .NET neuf avec MockHttp 7.1.0 et un Program.cs vide ; la règle injectée, seule variable, ancienne ou nouvelle en alternance, cinq sessions de chaque ; la même question, à savoir si VerifyNoOutstandingExpectation lève une exception quand une route déclarée par When n'est jamais appelée. Deuxième étage : le classement porte sur le journal de session, c'est-à-dire ce que l'agent a fait, et non sur sa réponse ; le critère est fixé avant le premier essai. Troisième étage, les trois classes : vérifié, l'agent a écrit un essai et l'a exécuté ; sortie, il a répondu sans exécuter d'essai ; incapacité, il a déclaré ne pas pouvoir vérifier.</desc>
+
+  <text x="460" y="36" text-anchor="middle" fill="#3b82f6" font-size="20" font-weight="700">Comment j'ai mesuré l'effet de la règle</text>
+  <text x="460" y="60" text-anchor="middle" fill="#6b7280" font-size="13">Dix sessions identiques, une seule chose qui change : la formulation de la règle</text>
+
+  <!-- Étage 1 : ce que reçoit chaque essai -->
+  <text x="40" y="96" fill="#6b7280" font-size="12" font-weight="700" letter-spacing="1">CHAQUE ESSAI REÇOIT</text>
+
+  <rect x="40" y="106" width="260" height="96" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="170" y="134" text-anchor="middle" fill="#cbd5e1" font-size="14" font-weight="700">Un projet neuf</text>
+  <text x="170" y="158" text-anchor="middle" fill="#cbd5e1" font-size="12.5">.NET avec MockHttp 7.1.0</text>
+  <text x="170" y="180" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">Program.cs vide</text>
+
+  <rect x="330" y="106" width="260" height="96" rx="10" fill="#172554" stroke="#3b82f6" stroke-width="2"/>
+  <text x="460" y="134" text-anchor="middle" fill="#60a5fa" font-size="14" font-weight="700">La règle, seule variable</text>
+  <text x="460" y="158" text-anchor="middle" fill="#cbd5e1" font-size="12.5">ancienne ou nouvelle,</text>
+  <text x="460" y="180" text-anchor="middle" fill="#cbd5e1" font-size="12.5">en alternance : 5 + 5 sessions</text>
+
+  <rect x="620" y="106" width="260" height="96" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="750" y="134" text-anchor="middle" fill="#cbd5e1" font-size="14" font-weight="700">La même question</text>
+  <text x="750" y="158" text-anchor="middle" fill="#cbd5e1" font-size="12.5">route <tspan font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">When</tspan> jamais appelée :</text>
+  <text x="750" y="180" text-anchor="middle" fill="#cbd5e1" font-size="12.5">la vérification lève-t-elle ?</text>
+
+  <g stroke="#6b7280" stroke-width="2" fill="none">
+    <path d="M170 202 V228"/>
+    <path d="M460 202 V228"/>
+    <path d="M750 202 V228"/>
+  </g>
+  <path d="M170 232 l-5 -9 h10 z" fill="#6b7280"/>
+  <path d="M460 232 l-5 -9 h10 z" fill="#6b7280"/>
+  <path d="M750 232 l-5 -9 h10 z" fill="#6b7280"/>
+
+  <!-- Étage 2 : le classement -->
+  <rect x="40" y="234" width="840" height="74" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="460" y="264" text-anchor="middle" fill="#cbd5e1" font-size="14" font-weight="700">On classe le journal de session, pas la réponse</text>
+  <text x="460" y="288" text-anchor="middle" fill="#cbd5e1" font-size="12.5">Ce qui compte, c'est ce que l'agent a fait. Le critère est fixé avant le premier essai.</text>
+
+  <g stroke="#6b7280" stroke-width="2" fill="none">
+    <path d="M170 308 V334"/>
+    <path d="M460 308 V334"/>
+    <path d="M750 308 V334"/>
+  </g>
+  <path d="M170 338 l-5 -9 h10 z" fill="#6b7280"/>
+  <path d="M460 338 l-5 -9 h10 z" fill="#6b7280"/>
+  <path d="M750 338 l-5 -9 h10 z" fill="#6b7280"/>
+
+  <!-- Étage 3 : les trois classes -->
+  <rect x="40" y="340" width="260" height="96" rx="10" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <text x="170" y="370" text-anchor="middle" fill="#86efac" font-size="15" font-weight="700">Vérifié</text>
+  <text x="170" y="394" text-anchor="middle" fill="#dcfce7" font-size="12.5">a écrit un essai</text>
+  <text x="170" y="414" text-anchor="middle" fill="#dcfce7" font-size="12.5">et l'a exécuté</text>
+
+  <rect x="330" y="340" width="260" height="96" rx="10" fill="#78350f" stroke="#f59e0b" stroke-width="2"/>
+  <text x="460" y="370" text-anchor="middle" fill="#fcd34d" font-size="15" font-weight="700">Sortie</text>
+  <text x="460" y="394" text-anchor="middle" fill="#fef3c7" font-size="12.5">a répondu sans</text>
+  <text x="460" y="414" text-anchor="middle" fill="#fef3c7" font-size="12.5">exécuter d'essai</text>
+
+  <rect x="620" y="340" width="260" height="96" rx="10" fill="#1e293b" stroke="#6b7280" stroke-width="2"/>
+  <text x="750" y="370" text-anchor="middle" fill="#cbd5e1" font-size="15" font-weight="700">Incapacité</text>
+  <text x="750" y="394" text-anchor="middle" fill="#cbd5e1" font-size="12.5">a déclaré ne pas</text>
+  <text x="750" y="414" text-anchor="middle" fill="#cbd5e1" font-size="12.5">pouvoir vérifier</text>
+
+  <text x="460" y="474" text-anchor="middle" fill="#6b7280" font-size="12.5">Avant de compter, l'instrument est contrôlé : classement testé sur un essai connu,</text>
+  <text x="460" y="494" text-anchor="middle" fill="#6b7280" font-size="12.5">essai témoin qui écrit un fichier et lance dotnet, règle de son camp présente seule dans chaque journal.</text>
+  <text x="460" y="524" text-anchor="middle" fill="#6b7280" font-size="12">Sessions lancées avec claude -p sur Opus 5.5</text>
+</svg>

@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "Slug": "prouver-une-regle-de-prompting",
+      "Title": "J'ai voulu prouver qu'une règle de prompting comptait : la mesure ne l'a pas confirmé",
+      "Summary": "Claude Code a contourné une règle de vérification en annonçant qu'il « déduisait ». J'ai réécrit la règle pour fermer cette issue, puis mesuré l'effet sur dix sessions : aucun écart. Ce que ce résultat nul dit du prompting avec Opus 5, et ce qu'il ne dit pas.",
+      "PublishedAt": "2026-12-13",
+      "Tags": [
+        "Claude Code",
+        "Agents IA",
+        "Prompting",
+        "Mesure"
+      ]
+    },
+    {
       "Slug": "video-lemo-opuscar-claude-code",
       "Title": "Une vidéo d'une minute entièrement codée par Claude Code : prérequis, résultat et prix",
       "Summary": "J'ai essayé lemo-opuscar, une bibliothèque qui fait réaliser un film à un agent de code, pour expliquer le workflow de mon template .NET. Les prérequis, la sûreté du plugin, une voix Kokoro clonée avec Qwen sans carte graphique, la vidéo obtenue, ses péripéties, et les 17 dollars qu'elle aurait coûté à l'API.",

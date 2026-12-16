@@ -1,9 +1,9 @@
 {
   "articles": [
     {
-      "Slug": "prompting-pas-mort-regle-mesuree",
-      "Title": "Le prompting n'est pas mort, il exige des règles plus précises : j'en ai mesuré une",
-      "Summary": "On lit partout qu'Anthropic a enterré les sous-agents et qu'il faut cesser de dire au modèle de vérifier. Les textes disent autre chose : retirer ce que le modèle fait déjà, rendre précis ce qu'il ne fait pas. Une règle de mon agent laissait une porte de sortie, je l'ai fermée, puis mesurée sur dix sessions. Le résultat n'est pas celui que j'espérais.",
+      "Slug": "prouver-une-regle-de-prompting",
+      "Title": "J'ai voulu prouver qu'une règle de prompting comptait : la mesure ne l'a pas confirmé",
+      "Summary": "Claude Code a contourné une règle de vérification en annonçant qu'il « déduisait ». J'ai réécrit la règle pour fermer cette issue, puis mesuré l'effet sur dix sessions : aucun écart. Ce que ce résultat nul dit du prompting avec Opus 5, et ce qu'il ne dit pas.",
       "PublishedAt": "2026-12-13",
       "Tags": [
         "Claude Code",

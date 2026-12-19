@@ -26,7 +26,7 @@ Une précision sur les « 70 % de contexte en moins » annoncés dans la vidéo 
 
 Beaucoup de failles d'un site ou d'une application mobile se trouvent en dehors des classes C# : une vue qui affiche un commentaire sans l'encoder, un script qui range un jeton de connexion dans le navigateur, un manifeste Android qui autorise le HTTP en clair.
 
-![Avant, sur une modification qui mêle une classe C# et une page Razor, le relecteur lit la classe, ignore la page et conclut « aucune vulnérabilité détectée ». Après, il lit les deux, et a pour consigne de n'annoncer « aucune vulnérabilité » que si chaque fichier de son périmètre a été relu](/posts/assets/relecture-securite-v0-6.svg)
+[![Avant, sur une modification qui mêle une classe C# et une page Razor, le relecteur lit la classe, ignore la page et conclut « aucune vulnérabilité détectée ». Après, il lit les deux, et a pour consigne de n'annoncer « aucune vulnérabilité » que si chaque fichier de son périmètre a été relu](/posts/assets/relecture-securite-v0-6.svg)](/posts/assets/relecture-securite-v0-6.svg)
 
 Le relecteur lit maintenant six types de fichiers au lieu d'un : le C#, les vues `.cshtml` et `.razor`, le JavaScript, et deux fichiers de configuration Android, le manifeste et la configuration réseau. Ses critères sont rangés par type de fichier, et il ne charge que ceux dont la modification a besoin. Le CSS et les bibliothèques JavaScript copiées dans le projet restent hors de son périmètre.
 
@@ -88,7 +88,7 @@ Comme le template traite les avertissements en erreurs, un champ mal nommé cass
 
 Le template envoie une partie de ses consignes au modèle à chaque requête. Avec tout ce que la 0.6 ajoute, ce volume aurait dû augmenter. Il a baissé, parce que j'ai revu le moment où les règles se chargent.
 
-![Ce que le template charge à chaque requête : environ 17 100 tokens en version 0.5, environ 5 200 tokens en version 0.6](/posts/assets/contexte-charge-v0-6.svg)
+[![Ce que le template charge à chaque requête : environ 17 100 tokens en version 0.5, environ 5 200 tokens en version 0.6](/posts/assets/contexte-charge-v0-6.svg)](/posts/assets/contexte-charge-v0-6.svg)
 
 Jusqu'ici, sept règles de C# partaient à chaque requête, même pour rédiger un plan ou corriger un workflow de CI. Elles déclarent maintenant les fichiers qu'elles concernent dans un en-tête `paths:`, et n'arrivent que lorsque Claude en ouvre un : un `.cs` pour toutes, et pour certaines un fichier de configuration comme `.editorconfig`.
 

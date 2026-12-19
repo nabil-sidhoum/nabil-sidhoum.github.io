@@ -321,10 +321,10 @@ nav a:hover[b-v4ny1ivt8j] { color: var(--accent); }
 
 .burger svg[b-0ou7cgy6rg] { width: 18px; height: 18px; }
 
-/* 900px : le layout desktop complet (brand + liens + actions ≈ 788px) déborde
-   sous ~820px ; on bascule en burger avant pour éviter tout scroll horizontal,
+/* 920px : le layout desktop complet (brand + liens + actions) demande 902px,
+   hors barre de défilement ; on bascule en burger avant pour éviter tout scroll horizontal,
    notamment au breakpoint tablette 768px. */
-@media (max-width: 900px) {
+@media (max-width: 920px) {
     .nav-inner[b-0ou7cgy6rg] { padding: 12px 16px; gap: 12px; }
     .nav-links[b-0ou7cgy6rg] { display: none; }
     .burger[b-0ou7cgy6rg] { display: inline-flex; }
@@ -336,7 +336,11 @@ nav a:hover[b-v4ny1ivt8j] { color: var(--accent); }
    la largeur. On resserre paddings et gaps pour rester sans débordement horizontal. */
 @media (max-width: 600px) {
     .nav-inner[b-0ou7cgy6rg] { padding: 12px 12px; gap: 8px; }
-    .nav-actions[b-0ou7cgy6rg] { gap: 6px; }
+    /* L'élément d'espacement ajoutait un gap de trop : 366px requis sur un écran de 360px. */
+    .nav-spacer[b-0ou7cgy6rg] { display: none; }
+    .nav-actions[b-0ou7cgy6rg] { gap: 6px; margin-left: auto; }
+    /* Sous 360px, la marque se tronque au lieu de faire déborder la page. */
+    .brand[b-0ou7cgy6rg] { font-size: 13.5px; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 }
 /* /Components/Nav/ThemeToggle.razor.rz.scp.css */
 .theme-toggle[b-q3e6ykqsav] {
@@ -1177,6 +1181,8 @@ nav a:hover[b-v4ny1ivt8j] { color: var(--accent); }
     color: var(--fg);
     font-size: 16px;
     line-height: 1.75;
+    /* Un identifiant long dans une citation ou un paragraphe débordait sur mobile. */
+    overflow-wrap: break-word;
 }
 
 .prose[b-wlriaazp94]  h1,

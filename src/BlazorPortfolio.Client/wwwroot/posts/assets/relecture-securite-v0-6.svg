@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif" role="img" aria-label="Avant, le relecteur lit la classe C#, ignore la page Razor et conclut aucune vulnérabilité détectée. Après, il lit les deux avant de conclure">
+  <desc>Comparaison en deux colonnes, pour une même modification qui touche Commande.cs et Commande.cshtml. Colonne avant, version 0.5 : Commande.cs est relu, Commande.cshtml n'est pas ouvert, le rapport conclut « aucune vulnérabilité détectée » sans le dire. Colonne après, version 0.6 : les deux fichiers sont relus avec les critères de leur surface, et l'agent a pour consigne de ne conclure « aucune vulnérabilité détectée » que si chaque fichier du périmètre a été relu.</desc>
+
+  <text x="460" y="40" text-anchor="middle" fill="#3b82f6" font-size="20" font-weight="700">Une même modification, deux rapports</text>
+  <text x="460" y="64" text-anchor="middle" fill="#6b7280" font-size="13">une classe C# et une page Razor</text>
+
+  <text x="225" y="104" text-anchor="middle" fill="#6b7280" font-size="13" font-weight="700" font-family="'JetBrains Mono', ui-monospace, monospace">AVANT · 0.5</text>
+
+  <rect x="40" y="122" width="175" height="84" rx="10" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <text x="127" y="158" text-anchor="middle" fill="#dcfce7" font-size="13" font-family="'JetBrains Mono', ui-monospace, monospace">Commande.cs</text>
+  <text x="127" y="184" text-anchor="middle" fill="#dcfce7" font-size="12.5">relu</text>
+
+  <rect x="235" y="122" width="175" height="84" rx="10" fill="#450a0a" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="322" y="158" text-anchor="middle" fill="#fee2e2" font-size="13" font-family="'JetBrains Mono', ui-monospace, monospace">Commande.cshtml</text>
+  <text x="322" y="184" text-anchor="middle" fill="#fee2e2" font-size="12.5">jamais ouvert</text>
+
+  <path d="M225 222 V262" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M225 270 l-5 -9 h10 z" fill="#6b7280"/>
+
+  <rect x="40" y="274" width="370" height="84" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="225" y="310" text-anchor="middle" fill="#cbd5e1" font-size="13.5">« aucune vulnérabilité détectée »</text>
+  <text x="225" y="336" text-anchor="middle" fill="#fca5a5" font-size="12.5">sans dire que la page n'a pas été lue</text>
+
+  <path d="M460 100 V368" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <text x="695" y="104" text-anchor="middle" fill="#3b82f6" font-size="13" font-weight="700" font-family="'JetBrains Mono', ui-monospace, monospace">APRÈS · 0.6</text>
+
+  <rect x="510" y="122" width="175" height="84" rx="10" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <text x="597" y="158" text-anchor="middle" fill="#dcfce7" font-size="13" font-family="'JetBrains Mono', ui-monospace, monospace">Commande.cs</text>
+  <text x="597" y="184" text-anchor="middle" fill="#dcfce7" font-size="12.5">critères du serveur</text>
+
+  <rect x="705" y="122" width="175" height="84" rx="10" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <text x="792" y="158" text-anchor="middle" fill="#dcfce7" font-size="13" font-family="'JetBrains Mono', ui-monospace, monospace">Commande.cshtml</text>
+  <text x="792" y="184" text-anchor="middle" fill="#dcfce7" font-size="12.5">critères des vues</text>
+
+  <path d="M695 222 V262" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M695 270 l-5 -9 h10 z" fill="#6b7280"/>
+
+  <rect x="510" y="274" width="370" height="84" rx="10" fill="#1e3a8a" stroke="#3b82f6" stroke-width="2"/>
+  <text x="695" y="310" text-anchor="middle" fill="#dbeafe" font-size="13.5">Les constats, fichier et ligne à l'appui</text>
+  <text x="695" y="336" text-anchor="middle" fill="#dbeafe" font-size="12.5">ou « aucune vulnérabilité », page comprise</text>
+
+  <text x="460" y="402" text-anchor="middle" fill="#6b7280" font-size="12.5">L'agent a pour consigne de ne pas conclure sur un fichier qu'il n'a pas relu</text>
+</svg>

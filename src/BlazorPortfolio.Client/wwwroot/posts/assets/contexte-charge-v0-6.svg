@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" font-family="'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif" role="img" aria-label="Ce que le template charge à chaque requête : environ 17 100 tokens en version 0.5, environ 5 200 tokens en version 0.6, soit 70 % de moins">
+  <desc>Deux barres horizontales à la même échelle. Version 0.5 : environ 17 100 tokens chargés à chaque requête. Version 0.6 : environ 5 200 tokens, soit 70 % de moins, parce que les sept règles C# ne se chargent plus qu'à l'ouverture d'un fichier qu'elles concernent. Estimation à 3,8 octets par token.</desc>
+
+  <text x="460" y="40" text-anchor="middle" fill="#3b82f6" font-size="20" font-weight="700">Ce que le template charge à chaque requête</text>
+  <text x="460" y="64" text-anchor="middle" fill="#6b7280" font-size="13">en tokens, estimés à 3,8 octets par token</text>
+
+  <text x="90" y="125" text-anchor="end" fill="#6b7280" font-size="14" font-weight="700" font-family="'JetBrains Mono', ui-monospace, monospace">0.5</text>
+  <rect x="110" y="96" width="760" height="48" rx="8" fill="#334155"/>
+  <text x="850" y="126" text-anchor="end" fill="#f1f5f9" font-size="16" font-weight="700">≈ 17 100</text>
+
+  <text x="90" y="195" text-anchor="end" fill="#3b82f6" font-size="14" font-weight="700" font-family="'JetBrains Mono', ui-monospace, monospace">0.6</text>
+  <rect x="110" y="166" width="231" height="48" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="2"/>
+  <text x="321" y="196" text-anchor="end" fill="#dbeafe" font-size="16" font-weight="700">≈ 5 200</text>
+  <text x="362" y="196" fill="#3b82f6" font-size="16" font-weight="700">−70 %</text>
+
+  <text x="460" y="250" text-anchor="middle" fill="#6b7280" font-size="12.5">Les sept règles C# n'arrivent plus qu'à l'ouverture d'un fichier qu'elles concernent</text>
+</svg>

@@ -9,6 +9,8 @@
     color: var(--fg);
     font-size: 16px;
     line-height: 1.75;
+    /* Un identifiant long dans une citation ou un paragraphe débordait sur mobile. */
+    overflow-wrap: break-word;
 }
 
 .prose ::deep h1,

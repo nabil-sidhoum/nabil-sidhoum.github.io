@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "Slug": "template-claude-code-v0-6",
+      "Title": "Mon relecteur de sécurité ne lisait que le C# : la version 0.6 de mon template Claude Code",
+      "Summary": "Le relecteur de sécurité de mon template .NET ignorait les vues et le JavaScript, et son rapport ne le signalait pas. La version 0.6 élargit ce qu'il lit. Ce que mes essais ont montré des failles que le modèle trouvait déjà seul, deux règles de build restées sans effet, et 70 % de consignes permanentes en moins.",
+      "PublishedAt": "2026-12-19",
+      "Tags": [
+        "Claude Code",
+        "Agents IA",
+        ".NET",
+        "Sécurité"
+      ]
+    },
+    {
       "Slug": "prouver-une-regle-de-prompting",
       "Title": "J'ai voulu prouver qu'une règle de prompting comptait : la mesure ne l'a pas confirmé",
       "Summary": "Claude Code a contourné une règle de vérification en annonçant qu'il « déduisait ». J'ai réécrit la règle pour fermer cette issue, puis mesuré l'effet sur dix sessions : aucun écart. Ce que ce résultat nul dit du prompting avec Opus 5, et ce qu'il ne dit pas.",
